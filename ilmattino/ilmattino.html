@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#17251e">
+  <meta name="description" content="IL MATTINO Ristorante Pizzeria — shije italiane, përbërës të freskët dhe mikpritje e ngrohtë.">
+  <title>IL MATTINO | Ristorante Pizzeria</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="IL MATTINO, faqja kryesore">
+      <img src="LOGO-M.png" alt="Logo IL MATTINO Ristorante Pizzeria">
+    </a>
+    <button class="menu-toggle" type="button" aria-label="Hap menynë" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+    <nav class="main-nav" aria-label="Navigimi kryesor">
+      <a href="#rreth-nesh">Rreth nesh</a>
+      <a href="#menu">Menuja</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#vleresime">Vlerësime</a>
+      <a class="nav-contact" href="#kontakti">Na kontaktoni <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-image"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span class="eyebrow-line"></span> Tetovë</p>
+        <h1 id="hero-title">Shija që të mbetet,<br><em>mikpritja që të kthen.</em></h1>
+        <p class="hero-copy">Shije të përgatitura me dashuri, përbërës të freskët dhe momente që ia vlen të ndahen.</p>
+        <div class="hero-actions">
+          <a class="button button-light" href="#menu">Zbulo menynë <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="hero-note"><span class="italian-dot"></span> Ristorante <span class="note-divider">·</span> Pizzeria</div>
+      <a class="scroll-cue" href="#rreth-nesh" aria-label="Lëviz poshtë"><span></span></a>
+    </section>
+
+    <section class="intro section-wrap" id="rreth-nesh">
+      <div class="intro-mark" aria-hidden="true"><img src="LOGO-M.png" alt=""></div>
+      <div class="intro-copy">
+        <p class="eyebrow eyebrow-dark">La nostra storia</p>
+        <h2>Traditë italiane,<br><em>mikpritje nga zemra.</em></h2>
+        <p>Te IL MATTINO, çdo pjatë nis me përbërës të zgjedhur dhe përfundon me kënaqësinë e një vakti të mirë. Ejani për një pizza të ngrohtë, një drekë të qetë apo një mbrëmje të bukur me njerëzit tuaj.</p>
+        <a class="underlined-link" href="#kontakti">Na vizitoni <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="intro-image image-frame">
+        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1100&q=85" alt="Ambient i ngrohtë restoranti" loading="lazy">
+        <span class="image-caption">Tavolinë e shtruar me dashuri</span>
+      </div>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="section-wrap menu-inner">
+        <div class="section-heading">
+          <h2>Menuja jonë</h2>
+          <p>Zgjidhni kategorinë tuaj të preferuar.</p>
+        </div>
+        <div class="menu-categories">
+          <button class="menu-card" type="button" data-menu-category="soft-drinks" aria-haspopup="dialog">
+            <div class="menu-card-icon" aria-hidden="true">✳</div>
+            <p class="menu-kicker">Të freskëta</p>
+            <h3>Pije freskuese</h3>
+            <p>Pije të ftohta për t’u shijuar në çdo moment.</p>
+            <span class="menu-card-number">01</span>
+          </button>
+          <button class="menu-card menu-card-featured" type="button" data-menu-category="hot-drinks" aria-haspopup="dialog">
+            <div class="menu-card-icon" aria-hidden="true">⌁</div>
+            <p class="menu-kicker">Të ngrohta</p>
+            <h3>Pije të nxehta</h3>
+            <p>Pije të ngrohta për një pushim të këndshëm.</p>
+            <span class="menu-card-number">02</span>
+          </button>
+          <button class="menu-card" type="button" data-menu-category="salads" aria-haspopup="dialog">
+            <div class="menu-card-icon" aria-hidden="true">♧</div>
+            <p class="menu-kicker">Të freskëta</p>
+            <h3>Sallata</h3>
+            <p>Sallata të freskëta për një vakt të lehtë.</p>
+            <span class="menu-card-number">03</span>
+          </button>
+          <button class="menu-card" type="button" data-menu-category="focaccia" aria-haspopup="dialog">
+            <div class="menu-card-icon" aria-hidden="true">◉</div>
+            <p class="menu-kicker">Nga furra</p>
+            <h3>Fokaçe</h3>
+            <p>Fokaçe të pjekura, me shije të këndshme mesdhetare.</p>
+            <span class="menu-card-number">04</span>
+          </button>
+          <button class="menu-card" type="button" data-menu-category="pasta" aria-haspopup="dialog">
+            <div class="menu-card-icon" aria-hidden="true">∿</div>
+            <p class="menu-kicker">Klasike italiane</p>
+            <h3>Pasta</h3>
+            <p>Pasta për t’u shijuar në një drekë apo darkë të mirë.</p>
+            <span class="menu-card-number">05</span>
+          </button>
+          <button class="menu-card menu-card-featured" type="button" data-menu-category="pizza" aria-haspopup="dialog">
+            <div class="menu-card-icon" aria-hidden="true">✳</div>
+            <p class="menu-kicker">Nga furra jonë</p>
+            <h3>Pizza</h3>
+            <p>Pizza të pjekura për t’u ndarë me miqtë dhe familjen.</p>
+            <span class="menu-card-number">06</span>
+          </button>
+          <button class="menu-card" type="button" data-menu-category="meat" aria-haspopup="dialog">
+            <div class="menu-card-icon" aria-hidden="true">◆</div>
+            <p class="menu-kicker">Specialitete</p>
+            <h3>Mishrat</h3>
+            <p>Shije të zgjedhura për adhuruesit e mishit.</p>
+            <span class="menu-card-number">07</span>
+          </button>
+          <button class="menu-card" type="button" data-menu-category="desserts" aria-haspopup="dialog">
+            <div class="menu-card-icon" aria-hidden="true">✧</div>
+            <p class="menu-kicker">Për fund të ëmbël</p>
+            <h3>Ëmbëlsira</h3>
+            <p>Një përfundim i ëmbël për vaktin tuaj.</p>
+            <span class="menu-card-number">08</span>
+          </button>
+        </div>
+        <p class="menu-demo-note">Produktet dhe çmimet janë shembull për demonstrim; përditësojini me menynë reale para publikimit.</p>
+      </div>
+    </section>
+
+    <section class="gallery-section section-wrap" id="galeria">
+      <div class="gallery-heading">
+        <div>
+          <h2>Momente nga IL MATTINO</h2>
+        </div>
+        <a class="underlined-link" href="https://www.instagram.com/ilmattino.ristorante/" target="_blank" rel="noopener noreferrer">Na ndiqni në Instagram <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="gallery-grid">
+        <figure class="gallery-item gallery-tall">
+          <img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=900&q=85" alt="Pizza e sapopjekur" loading="lazy">
+          <figcaption>Shije që mbahen mend</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=850&q=85" alt="Pjatë italiane e përgatitur me kujdes" loading="lazy">
+          <figcaption>Traditë në çdo pjatë</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=850&q=85" alt="Atmosferë restoranti" loading="lazy">
+          <figcaption>Momente së bashku</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="reviews-section" id="vleresime">
+      <div class="section-wrap reviews-inner">
+        <div class="reviews-heading">
+          <h2>Fjalët tuaja<br><em>na bëjnë të buzëqeshim.</em></h2>
+          <p class="reviews-intro">Përshtypjet e mysafirëve tanë janë pjesë e historisë sonë. Lexoni vlerësimet ose ndani përvojën tuaj në Google.</p>
+          <a class="button button-light" id="google-review-link" href="https://maps.app.goo.gl/bQ9ip9v1hCNsXm3TA" target="_blank" rel="noopener noreferrer">Shiko Google Reviews <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="reviews-panel" aria-live="polite">
+          <div class="reviews-topline"><span class="google-g">G</span><span>Vlerësime në Google</span></div>
+          <div id="google-reviews" class="reviews-content">
+            <div class="reviews-placeholder">
+              <span class="stars" aria-label="Pesë yje">★★★★★</span>
+              <h3>Faleminderit që na zgjidhni.</h3>
+              <p>Vlerësimet më të fundit do të shfaqen këtu kur të lidhet profili i restorantit në Google Maps.</p>
+            </div>
+          </div>
+          <p class="reviews-config-note" id="reviews-config-note">Për vlerësime automatike nevojiten Google Maps Place ID dhe API key.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section section-wrap" id="kontakti">
+      <div class="contact-title">
+        <h2>Një tavolinë e mirë<br><em>ju pret.</em></h2>
+      </div>
+      <div class="contact-details">
+        <div class="contact-item">
+          <span class="contact-label">Na telefononi</span>
+          <a href="tel:+38972222342">+389 72 222 342</a>
+        </div>
+        <div class="contact-item">
+          <span class="contact-label">Rrjetet sociale</span>
+          <div class="social-links">
+            <a href="https://www.instagram.com/ilmattino.ristorante/" target="_blank" rel="noopener noreferrer">Instagram <span aria-hidden="true">↗</span></a>
+            <a href="https://www.facebook.com/profile.php?id=61597262531742" target="_blank" rel="noopener noreferrer">Facebook <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <span class="contact-label">Na gjeni në hartë</span>
+          <a id="maps-link" href="https://maps.app.goo.gl/bQ9ip9v1hCNsXm3TA" target="_blank" rel="noopener noreferrer">Hap Google Maps <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="contact-bottom">
+        <p>Na telefononi për rezervime dhe informata.</p>
+        <a class="button button-dark" href="https://wa.me/38972222342?text=P%C3%ABrsh%C3%ABndetje%2C%20d%C3%ABshiroj%20t%C3%AB%20rezervoj%20nj%C3%AB%20tavolin%C3%AB%20te%20IL%20MATTINO." target="_blank" rel="noopener noreferrer">Rezervo tani <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="#top">IL MATTINO<span>RISTORANTE · PIZZERIA</span></a>
+    <p class="copyright">© <span id="current-year"></span> IL MATTINO. Krijuar nga Jeton Elezi · <a href="https://www.jetonelezi.com" target="_blank" rel="noopener noreferrer">www.jetonelezi.com</a></p>
+  </footer>
+
+  <div class="qr-modal" id="qr-modal" role="dialog" aria-modal="true" aria-labelledby="qr-title" aria-hidden="true">
+    <div class="qr-dialog">
+      <button class="qr-close" type="button" aria-label="Mbyll dritaren">&times;</button>
+      <p class="eyebrow eyebrow-dark">Menu digitale</p>
+      <h2 id="qr-title">Skano &amp; shijo</h2>
+      <p>Skano kodin me kamerën e telefonit për të hapur menynë online.</p>
+      <div id="qrcode" class="qr-code" aria-label="Kodi QR për menynë"></div>
+      <p class="qr-status" id="qr-status">Kodi QR hap menynë në këtë faqe.</p>
+    </div>
+  </div>
+  <div class="menu-modal" id="menu-modal" role="dialog" aria-modal="true" aria-labelledby="menu-dialog-title" aria-hidden="true">
+    <div class="menu-dialog">
+      <button class="menu-close" type="button" aria-label="Mbyll menynë">&times;</button>
+      <p class="eyebrow eyebrow-dark">Menu digitale · Çmime shembull</p>
+      <h2 id="menu-dialog-title"></h2>
+      <p class="menu-dialog-note">Çmimet janë vetëm shembull dhe nuk janë konfirmuar nga restoranti.</p>
+      <ul class="menu-item-list" id="menu-item-list"></ul>
+    </div>
+  </div>
+</body>
+</html>
